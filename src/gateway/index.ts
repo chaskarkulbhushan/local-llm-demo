@@ -1,1 +1,1 @@
-export { gateway } from "./gatewayInstance"
+export { gateway } from "./gatewayInstance.ts"

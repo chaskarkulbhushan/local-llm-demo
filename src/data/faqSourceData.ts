@@ -1,6 +1,6 @@
 import type { FAQEntry } from "smart-ai-gateway-sdk"
 
-export const knowledgeBase: FAQEntry [] = [
+export const faqSourceData: FAQEntry [] = [
     {
         question:"How do I reset my password?",
         answer: "Open My Account Setting and click on reset password"
