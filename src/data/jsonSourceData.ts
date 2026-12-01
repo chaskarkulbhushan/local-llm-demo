@@ -1,8 +1,8 @@
-import { JsonSource } from "smart-ai-gateway-sdk"
+//import { JsonSource } from "smart-ai-gateway-sdk"
 import type { JsonRecord, JsonValue } from "smart-ai-gateway-sdk"
 
 const tags: JsonValue = ["leave", "resume"];
-const records: JsonRecord[] = [
+export const jsonSourceData: JsonRecord[] = [
  
     {
       category: {
@@ -23,8 +23,8 @@ const records: JsonRecord[] = [
     }
 ];
 
-export const jsonSourceData = new JsonSource({
+/* export const jsonSourceData = new JsonSource({
   records: records,
   searchableFields: ["category.name", "answer"],
   answerField: "resolution"
-});
+}); */

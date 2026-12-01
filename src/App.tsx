@@ -31,8 +31,7 @@ function App() {
     setSearchResult(null);
 
     try {
-      const result = await gateway.ask(query);
-
+      const result = await (await gateway).ask(query);
       console.log('Gateway response:', result);
 
       setSearchResult(result as SearchResponse);
